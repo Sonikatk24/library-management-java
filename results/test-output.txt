@@ -1,0 +1,8 @@
+PASS  issued book becomes unavailable
+PASS  cannot issue the same book twice
+PASS  on-time return has no fine
+PASS  5 days late costs Rs. 10
+PASS  returning a book that is not issued fails
+PASS  max 3 active loans per member
+PASS  search is case-insensitive
+All tests passed

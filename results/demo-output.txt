@@ -1,0 +1,21 @@
+== Catalogue ==
+#1 Clean Code                   Robert C. Martin     Available
+#2 Introduction to Algorithms   Thomas H. Cormen     Available
+#3 Effective Java               Joshua Bloch         Available
+#4 Database System Concepts     Abraham Silberschatz Available
+#5 Head First Java              Kathy Sierra         Available
+
+== Issue books on 2026-11-02 ==
+Asha has 2 active loans; due date 2026-11-16
+
+== Rules being enforced ==
+Issue book #1 to Ravi -> Book is already issued
+4th book for Asha -> Member already has 3 books
+
+== Returns ==
+Book #1 returned on time (day 10): fine Rs. 0
+Book #2 returned 6 days late (day 20): fine Rs. 12
+
+== Search "java" ==
+#3 Effective Java               Joshua Bloch         Issued
+#5 Head First Java              Kathy Sierra         Available
